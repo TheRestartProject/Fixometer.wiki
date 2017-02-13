@@ -1,6 +1,4 @@
-# Installation Guidelines
-
-These instructions currently assume you are running Ubuntu 16.10.
+These instructions currently assume you are using Ubuntu 16.10.
 
 ## Get code
 
