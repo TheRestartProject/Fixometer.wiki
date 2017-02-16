@@ -89,13 +89,13 @@ Add
 
 ## Configure
 
-* Amend `config/config.php`
+* Copy `config/config.example.php` to `config/config.php` and amend as necessary.
 
 ```
 /** Wordpress Remote Publishing endpoint **/  
 ```
 
-* Amend `config/database.php` to match DB/user created earlier
+* Copy `config/database.example.php` to `config/database.php` and amend as necessary:
 
 ```
 define('DBTYPE', 'mysql');                                                              
