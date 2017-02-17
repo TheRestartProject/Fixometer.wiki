@@ -125,8 +125,19 @@ Add
 
 * Copy `config/config.example.php` to `config/config.php` and amend as necessary.
 
+You will likely want to change the environment to `development` while working on the code:
+
 ```
-/** Wordpress Remote Publishing endpoint **/  
+define( 'SYSTEM_STATUS', 'development');
+```
+
+To set up the link to the Wordpress front-end, you will need to amend the lines for this:
+
+```
+/** Wordpress Remote Publishing endpoint **/
+define('WP_XMLRPC_ENDPOINT', 'http://wordpress.yavin/xmlrpc.php');
+define('WP_XMLRPC_USER', 'xml-bot');
+define('WP_XMLRPC_PSWD', 'dna%ba$MXF^x6#UW$fuigUkX');
 ```
 
 * Copy `config/database.example.php` to `config/database.php` and amend as necessary:
