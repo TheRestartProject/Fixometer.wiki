@@ -65,7 +65,7 @@ mysql> source data/migrations/00001-InitialiseDB.sql;
 * create symlink to source files in /var/www/
 
 ```
-sudo ln -s /home/neil/Code/fixometer /var/www/fixometer.dev
+sudo ln -s /home/<username>/Code/fixometer /var/www/fixometer.dev
 ```
 
 * create conf in sites-enabled
@@ -95,6 +95,17 @@ sudo vim /etc/apache2/sites-available/fixometer.dev.conf
 
 ```
 $ sudo a2ensite fixometer.dev
+````
+
+* Make sure mod_rewrite is enabled
+
+```
+$ sudo a2enmod rewrite
+```
+
+* Reload apache2 config:
+
+```
 $ sudo service apache2 reload
 ```
 
