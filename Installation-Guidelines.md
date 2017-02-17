@@ -23,7 +23,7 @@ sudo apt install mysql-server
 e.g.
 
 ```
-sudo apt install php5 php5-mysql
+sudo apt install php5 php5-mysql php5-gd
 ```
 
 * Apache
