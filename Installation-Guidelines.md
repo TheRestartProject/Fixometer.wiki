@@ -13,9 +13,26 @@ $ cd fixometer
 ## Install dependencies
 
 * MySQL
+
+```
+sudo apt install mysql-server
+```
+
 * PHP
-  - need pdo_mysql
+
+e.g.
+
+```
+sudo apt install php5 php5-mysql
+```
+
 * Apache
+
+Probably installed with the PHP install, however:
+
+```
+sudo apt install apache2
+```
 
 ## Create MySQL DB
 
@@ -28,14 +45,20 @@ mysql> create database fixometer_dev;
 
 * create a DB user for it
 
+```
+$ mysql -u root -p
+mysql> create user 'fixometer_root'@'localhost' identified by 'str0ngp4ssw0rd!';
+mysql> grant all privileges on fixometer_dev.* to 'fixometer_root'@'localhost';
+```
+
 * seed it with dummy data
 
 ```
-mysql> source data/seed.sql;
+mysql> source data/migrations/00001-InitialiseDB.sql;
 ```
 
 * be aware of definer views
-  - they are tied to specific install of MySQL
+  - they are tied to specific username
   
 ## Setup site in Apache
 
@@ -100,7 +123,7 @@ Add
 ```
 define('DBTYPE', 'mysql');                                                              
 define('DBUSER', 'fixometer_root');
-define('DBPASS', 'p4ssw0rd');     
+define('DBPASS', 'str0ngp4ssw0rd!');     
 define('DBNAME', 'fixometer_dev'); 
 define('DBHOST', 'localhost');  
 ```
