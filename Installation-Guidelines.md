@@ -149,3 +149,11 @@ define('DBPASS', 'str0ngp4ssw0rd!');
 define('DBNAME', 'fixometer_dev'); 
 define('DBHOST', 'localhost');  
 ```
+
+### Image uploads
+
+Images can be uploaded for group and user profiles.  In order to do enable this, create an `uploads` directory under `public` and ensure that it is owned by the `www-data` user (or at least that it has write access to it).
+
+```
+$ sudo chown www-data uploads/
+```
