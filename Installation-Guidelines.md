@@ -79,10 +79,10 @@ sudo vim /etc/apache2/sites-available/fixometer.dev.conf
 	ServerAdmin webmaster@localhost
 	ServerName fixometer.dev
 	ServerAlias www.fixometer.dev
-	DocumentRoot /var/www/fixometer.dev/public
+	DocumentRoot /var/www/fixometer.dev
 	ErrorLog ${APACHE_LOG_DIR}/error.log
 	CustomLog ${APACHE_LOG_DIR}/access.log combined
-        <Directory /var/www/fixometer.dev/public>
+        <Directory /var/www/fixometer.dev>
             Options Indexes FollowSymLinks MultiViews
             AllowOverride all
             Order allow,deny
