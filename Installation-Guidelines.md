@@ -23,7 +23,7 @@ sudo apt install mysql-server
 e.g.
 
 ```
-sudo apt install php5 php5-mysql php5-gd
+sudo apt install php5 php5-mysql php5-gd php5-curl php5-xmlrpc
 ```
 
 * Apache
@@ -131,7 +131,7 @@ You will likely want to change the environment to `development` while working on
 define( 'SYSTEM_STATUS', 'development');
 ```
 
-To set up the link to the Wordpress front-end, you will need to amend the lines for this:
+To set up the link to the Wordpress front-end, you will need to amend the credentials for the Wordpress user:
 
 ```
 /** Wordpress Remote Publishing endpoint **/
