@@ -150,6 +150,9 @@ define('DBNAME', 'fixometer_dev');
 define('DBHOST', 'localhost');  
 ```
 
+* Create an initial user with the 'Root' role in the database
+  * you can then log in with this user to create other users
+
 ### Image uploads
 
 Images can be uploaded for group and user profiles.  In order to do enable this, create an `uploads` directory under `public` and ensure that it is owned by the `www-data` user (or at least that it has write access to it).
