@@ -8,6 +8,8 @@ It has to be the latter - the events need to be created manually via the Fixomet
 
 ## devices table properties
 
+Have a look at: https://github.com/TheRestartProject/Fixometer/blob/master/data/migrations/00001-InitialiseDB.sql .  Some further details are below.
+
 > 'category' and 'category_creation' are IDs provided by you? 
 
 Category ids are below.  category_creation refers to category revisions however it is not currently being used.  The category_creation value is currently always the same as the category id. 
