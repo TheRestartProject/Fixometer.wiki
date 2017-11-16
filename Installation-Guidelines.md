@@ -20,6 +20,7 @@ sudo apt install mysql-server
 
 * PHP
 
+Use PHP5 or later (e.g. 7.1 is default with Ubuntu 17.10)
 e.g.
 
 ```
