@@ -55,6 +55,7 @@ mysql> grant all privileges on fixometer_dev.* to 'fixometer_root'@'localhost';
 * seed it with dummy data
 
 ```
+mysql> use fixometer_dev;
 mysql> source data/migrations/00001-InitialiseDB.sql;
 ```
 
