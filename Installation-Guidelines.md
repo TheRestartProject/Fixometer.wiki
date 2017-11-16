@@ -52,11 +52,10 @@ mysql> create user 'fixometer_root'@'localhost' identified by 'str0ngp4ssw0rd!';
 mysql> grant all privileges on fixometer_dev.* to 'fixometer_root'@'localhost';
 ```
 
-* seed it with dummy data
+* Apply the database schema revisions in order
 
 ```
-mysql> use fixometer_dev;
-mysql> source data/migrations/00001-InitialiseDB.sql;
+cat `ls -1 data/migrations/*.sql | sort -n` | mysql -u root -p fixometer_dev
 ```
 
 * be aware of definer views
