@@ -2,6 +2,8 @@
 
 * To learn about [npm](https://docs.npmjs.com/getting-started/what-is-npm).
 
+* To learn about [Grunt](https://gruntjs.com/)
+
 <u>**In command line interface:**</u>
 * Now install and update the npm to latest version by using following command.<br>
       1. npm install<br>
