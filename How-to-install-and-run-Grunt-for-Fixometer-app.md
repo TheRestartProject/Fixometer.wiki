@@ -34,7 +34,7 @@
 * **grunt concat:dist** - This concat command is used to concat all the .js files into single .js file.
 * **grunt uglify** -  This uglify command is used to compress the .js file.
 
-* Thus the above two commands means that they combine and compress the .js file in order to decrease the download time of the project. 
+* Thus the above two commands are used to combine and compress the .js files in order to decrease the download time of the project. 
 
 
 
