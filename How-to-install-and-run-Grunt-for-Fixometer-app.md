@@ -31,7 +31,7 @@
 * So whenever we make changes to base.js file in fixometer project, save the file in editor and run the following commands in gitbash terminal.<br>
       1. c:/vhosts/fixometer.test -  $ grunt concat:dist && grunt uglify
 
-* **grunt concat:dist** - This concat command is used to concat all the .js files into one .js file.
+* **grunt concat:dist** - This concat command is used to concat all the .js files into single .js file.
 * **grunt uglify** -  This uglify command is used to compress the .js file.
 
 * Thus the above two points means that they combine and compress the .js file in order to decrease the download time of the project. 
