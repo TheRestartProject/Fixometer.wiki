@@ -20,6 +20,7 @@ In general the approach is for each test's feature definition to setup scenarios
 
 ## Debug Mode
 Travis has a [Debug Mode](https://docs.travis-ci.com/user/running-build-in-debug-mode/) that allows you to 'jump into' the running test environment and step through the stages, explore working data etc.  The debug session is time limited to 30 minutes.  You'll need to generate a API token to enable debug, then get the job ID and call:
+
 `curl -s -X POST \`
    `-H "Content-Type: application/json" \`
    `-H "Accept: application/json" \`
@@ -28,3 +29,4 @@ Travis has a [Debug Mode](https://docs.travis-ci.com/user/running-build-in-debug
    `-d '{ "quiet": true }' \`
    `https://api.travis-ci.org/job/<job-id>/debug`
 
+The log will give you a SSH session ID for TMate that you can connect to.
