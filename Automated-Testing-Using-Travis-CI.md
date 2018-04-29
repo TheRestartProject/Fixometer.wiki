@@ -19,7 +19,12 @@ Then the _script_ section runs [Codeception](https://codeception.com/) acceptanc
 In general the approach is for each test's feature definition to setup scenarios by stating the contextual data (i.e. "Given there's these records in the database..."), some action (e.g. "When I view the headline stats...") and an expected outcome ("Then the CO2 diverted should be...").  Each scenario should be idempotent, should not affect subsequent scenarios.  
 
 ## Debug Mode
-Travis has a [Debug Mode](https://docs.travis-ci.com/user/running-build-in-debug-mode/) that allows you to 'jump into' the running test environment and step through the stages, explore working data etc.  The debug session is time limited to 30 minutes.  You'll need to generate a API token to enable debug, then call:
-{{{
-}}}
+Travis has a [Debug Mode](https://docs.travis-ci.com/user/running-build-in-debug-mode/) that allows you to 'jump into' the running test environment and step through the stages, explore working data etc.  The debug session is time limited to 30 minutes.  You'll need to generate a API token to enable debug, then get the job ID and call:
+`curl -s -X POST \`
+   `-H "Content-Type: application/json" \`
+   `-H "Accept: application/json" \`
+   `-H "Travis-API-Version: 3" \`
+   `-H "Authorization: token <API-token>" \`
+   `-d '{ "quiet": true }' \`
+   `https://api.travis-ci.org/job/<job-id>/debug`
 
