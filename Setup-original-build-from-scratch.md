@@ -5,8 +5,9 @@
 3. Create a new DB in phpmyadmin called `fixometer_dev` and import the individual migrations from `data/migrations`
 4. Copy the `config/config.example.php` to `config/config.php`, making sure the following is there:
 
-     >  define( 'SYSTEM_STATUS', 'development');<br/>
-     /** Wordpress Remote Publishing endpoint **/<br/>
+     >  define( 'SYSTEM_STATUS', 'development');
+     >
+     > /** Wordpress Remote Publishing endpoint **/<br/>
      define('WP_XMLRPC_ENDPOINT', 'http://wordpress.yavin/xmlrpc.php');<br/>
      define('WP_XMLRPC_USER', 'xml-bot');<br/>
      define('WP_XMLRPC_PSWD', 'dna%ba$MXF\^x6#UW$fuigUkX');
