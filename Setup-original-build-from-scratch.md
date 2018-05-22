@@ -6,6 +6,7 @@
 4. Copy the `config/config.example.php` to `config/config.php`, making sure the following is there:
 
      >  define( 'SYSTEM_STATUS', 'development');<br/>
+
      /** Wordpress Remote Publishing endpoint **/<br/>
      define('WP_XMLRPC_ENDPOINT', 'http://wordpress.yavin/xmlrpc.php');<br/>
      define('WP_XMLRPC_USER', 'xml-bot');<br/>
