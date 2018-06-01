@@ -10,7 +10,7 @@ Firstly we decided to get a feel for how the product functioned already by navig
 
 The build already had some migrations of its own but all were in raw SQL. Laravel has its own built-in module that handles all the stuff to do with Databases which is called Eloquent. Previous migrations were translated to Eloquent and all future migrations will use the same format to help with continuity between builds. An example of this:
 
-	`public function getRolePermissions($role){
+	 `public function getRolePermissions($role){
             $sql = 'SELECT p.idpermissions, p.permission, r.idroles, r.role FROM permissions AS p
                     INNER JOIN roles_permissions AS rp ON rp.permission = p.idpermissions
                     INNER JOIN roles AS r ON rp.role= r.idroles
