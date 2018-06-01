@@ -24,12 +24,12 @@ The build already had some migrations of its own but all were in raw SQL. Larave
             return $stmt->fetchAll(PDO::FETCH_OBJ);
         }`
 Went to this:
-`public function getRolePermissions($role){
+       `public function getRolePermissions($role){
         return DB::select(DB::raw('SELECT p.idpermissions, p.permission, r.idroles, r.role FROM permissions AS p
                 INNER JOIN roles_permissions AS rp ON rp.permission = p.idpermissions
                 INNER JOIN roles AS r ON rp.role= r.idroles
                 WHERE r.role = :role'), array('role' => $role));
-    }`
+       }`
 
 
 A lot simpler!
