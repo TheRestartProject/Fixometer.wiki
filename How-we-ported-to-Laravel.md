@@ -55,7 +55,7 @@ Some of the major changes to the build were:
 * Changed the FILE usage to FixometerFile - This was changed so that it didn’t conflict with Laravel's built-in File facade.
 * Return views() instead of setting variables on Controllers - This is because it uses Laravel's built views helper to transfer to the frontend, so sets all variables in one statement
 
-  `return view('user.edit', [
+                    `return view('user.edit', [
                       'title' => 'Edit User',
                       'langs' => $fixometer_languages,
                       'user' => $user,
